@@ -57,9 +57,9 @@ W 11/11/26      | C11 - FD2 School 4                                | [F05]     
 W 11/18/26      | C12 - Project Work 1                              | [P01], [P02], [R]03 |
 W 11/25/26      | Thanksgiving Break                                |                     |
 W 12/02/26      | C13 - Project Work 2 - Reading & Discussion 3     |                     |
-W 12/09/26      | C14 - Project Work 3                              |                     |
+W 12/09/26      | C14 - Project Work 3                              | [W]01               |
 &nbsp;          |                                                   |                     |
-S 12/19/26      | ~~2:00pm - Final Exam Period~~                    |                     |
+S 12/19/26      | ~~2:00pm - Final Exam Period~~                    | Due: [P02], [W]01   |
 
 Note: Unlinked assignments and due dates are tentative and subject to change.
 
@@ -96,6 +96,8 @@ Key:
 
 [P01]: https://github.com/Dickinson-comp290/FD2-School-Kit-F26/issues/67
 [P02]: https://github.com/Dickinson-comp290/FD2-School-Kit-F26/issues/68
+
+[W]: materials/W01.md
 
 ---
 
